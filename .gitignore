@@ -1,0 +1,13 @@
+# Environnement Python (recréé par `uv sync`)
+.venv/
+__pycache__/
+
+# Données générées par l'indexation (recréées par ingestion.py)
+media/
+
+# Secrets (étape 4)
+.env
+
+# Documents du cours : on ne garde que le PDF de test
+pdf_depo/*
+!pdf_depo/attention.pdf
